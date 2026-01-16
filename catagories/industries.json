@@ -1,0 +1,427 @@
+{
+    "AGRICULTURE, FORESTRY AND FISHING": {
+        "AGRICULTURE AND HORTICULTURE": {
+            "AGRICULTURE": {
+                "CATTLE FARMING": {},
+                "EGG PRODUCTION": {},
+                "PIG FARMING": {},
+                "POULTRY FARMING": {},
+                "SHEEP FARMING": {},
+                "SUGAR BEET GROWING": {},
+                "GRAIN, CEREALS FARMING": {},
+                "SUGAR CANE GROWING": {},
+                "COFFEE GROWING": {},
+                "COTTON GROWING": {},
+                "RUBBER GROWING": {},
+                "TEA GROWING": {},
+                "COCOA GROWING": {},
+                "TOBACCO GROWING": {}
+            },
+            "HORTICULTURE": {
+                "FRUIT GROWING": {},
+                "VEGETABLE GROWING": {},
+                "SOYA GROWING": {}
+            }
+        },
+        "FORESTRY": {},
+        "FISHING": {}
+    },
+    "ENERGY AND WATER SUPPLY": {
+        "COAL MINING": {},
+        "COKE PRODUCTION": {},
+        "PETROLEUM AND NATURAL GAS": {
+            "CRUDE OIL EXPLORATION": {},
+            "CRUDE OIL EXTRACTION": {},
+            "NATURAL GAS EXPLORATION": {},
+            "NATURAL GAS EXTRACTION": {}
+        },
+        "PETROLEUM REFINING AND PROCESSING": {},
+        "NUCLEAR FUEL": {},
+        "ELECTRICITY, GAS UTILITIES": {
+            "ELECTRICITY PRODUCTION": {
+                "HYDRO ELECTRIC POWER": {},
+                "NUCLEAR POWER": {}
+            },
+            "GAS PRODUCTION": {},
+            "ALTERNATIVE ENERGY PRODUCTION": {}
+        },
+        "WATER SUPPLY": {}
+    },
+    "METALS AND MINERALS": {
+        "METAL ORE EXTRACTION": {},
+        "METAL MANUFACTURING": {
+            "IRON AND STEEL": {},
+            "STEEL TUBES": {},
+            "STEEL COLD ROLLING AND FORMING": {},
+            "NON FERROUS METALS": {
+                "ALUMINIUM AND ALUMINIUM ALLOYS": {},
+                "COPPER AND COPPER ALLOYS": {},
+                "OTHER NON FERROUS METALS": {
+                    "BASE NON FERROUS METALS": {},
+                    "PRECIOUS METALS": {}
+                }
+            }
+        },
+        "EXTRACTION OF MINERALS": {},
+        "MINERAL PRODUCTS": {
+            "STRUCTURAL CLAY PRODUCTS": {},
+            "CEMENT, LIME AND PLASTER": {},
+            "BUILDING PRODUCTS": {},
+            "ASBESTOS PRODUCTS": {},
+            "STONE AND SLATE PRODUCTS": {},
+            "ABRASIVE PRODUCTS": {},
+            "GLASS AND GLASS PRODUCTS": {
+                "GLASS FIBRE": {}
+            },
+            "CERAMIC PRODUCTS": {}
+        },
+        "CHEMICAL INDUSTRY": {
+            "BASIC INDUSTRIAL CHEMICALS": {
+                "INORGANIC CHEMICALS": {},
+                "ORGANIC CHEMICALS INCL. PETROCHEMICALS": {},
+                "FERTILISERS": {},
+                "SYNTHETIC RESINS, POLYMERS AND PLASTICS": {},
+                "DYESTUFFS AND PIGMENTS": {}
+            },
+            "PAINTS": {},
+            "PRINTING INKS": {},
+            "ADHESIVES": {},
+            "EXPLOSIVES": {},
+            "INDUSTRIAL CHEMICALS INCL. GASES": {},
+            "PESTICIDES": {},
+            "PHARMACEUTICALS": {},
+            "SOAPS AND COSMETICS": {}
+        },
+        "SYNTHETIC FIBRES INCL. POLYESTER": {}
+    },
+    "METAL GOODS AND ENGINEERING": {
+        "METAL GOODS INCL. NUTS AND BOLTS": {},
+        "MECHANICAL ENGINEERING": {
+            "INDUSTRIAL PLANT AND STEELWORK": {},
+            "BOILERS AND PROCESS PLANT FABRICATIONS": {},
+            "AGRICULTURAL MACHINERY": {},
+            "MACHINE TOOLS": {},
+            "TEXTILE MACHINERY": {},
+            "FOOD PROCESSING MACHINERY": {},
+            "CHEMICAL INDUSTRY MACHINERY": {},
+            "MINING MACHINERY": {},
+            "CONSTRUCTION MACHINERY": {},
+            "LIFTING AND HANDLING EQUIPMENT": {},
+            "POWER TRANSMISSION EQUIPMENT": {},
+            "WOODWORKING MACHINERY": {},
+            "RUBBER AND PLASTICS WORKING MACHINERY": {},
+            "LEATHERWORKING AND FOOTWEAR MACHINERY": {},
+            "PAPER MAKING MACHINERY": {},
+            "GLASS AND CERAMIC WORKING MACHINERY": {},
+            "INDUSTRIAL AND MARINE ENGINES": {},
+            "COMPRESSORS, HYDRAULIC, PNEUMATIC": {},
+            "REFRIGERATING, HEATING, AIR CONDITIONING": {},
+            "WEIGHING MACHINERY": {},
+            "PORTABLE POWER TOOLS": {},
+            "PUMPS": {},
+            "ARMS MANUFACTURING": {}
+        },
+        "ELECTRONIC OFFICE EQUIPMENT": {},
+        "COMPUTER SYSTEMS AND SOFTWARE": {
+            "COMPUTERS AND PERSONAL COMPUTERS": {},
+            "COMPUTER PERIPHERALS INCL. MODEMS": {},
+            "COMPUTER PRINTERS": {},
+            "OPTICAL CHARACTER READERS": {},
+            "COMPUTER TERMINALS, WORK STATIONS": {},
+            "WORD PROCESSORS": {},
+            "SECONDARY MEMORY STORES": {},
+            "SYSTEMS SOFTWARE": {},
+            "APPLICATIONS SOFTWARE": {},
+            "KNOWLEDGE BASED SYSTEMS": {}
+        },
+        "DATACOMMUNICATIONS AND NETWORKING": {},
+        "ELECTRICAL AND ELECTRONIC ENGINEERING": {
+            "WIRES AND CABLES": {},
+            "BASIC ELECTRICAL EQUIPMENT": {},
+            "BATTERIES": {},
+            "ALARMS AND SIGNALLING EQUIPMENT": {},
+            "ELECTRICAL EQUIPMENT FOR VEHICLES": {},
+            "INDUSTRIAL ELECTRICAL EQUIPMENT": {},
+            "TELECOMMUNICATIONS EQUIPMENT": {
+                "TELEPHONE EQUIPMENT": {},
+                "ELECTRICAL INSTUMENTS, CONTROL SYSTEMS": {},
+                "RADAR AND ELECTRONIC EQUIPMENT": {},
+                "PASSIVE COMPONENTS, PRINTED CIRCUITS": {}
+            },
+            "RECORDS, TAPES AND DISCS": {},
+            "ELECTRONIC ACTIVE COMPONENTS": {},
+            "COMPONENTS FOR ELECTRONIC GOODS": {},
+            "ELECTRONIC CONSUMER GOODS": {},
+            "ELECTRICAL APPLIANCES": {},
+            "ELECTRIC LIGHTING EQUIPMENT": {}
+        },
+        "MOTOR VEHICLES AND PARTS": {
+            "PASSENGER CARS": {},
+            "COMMERCIAL VEHICLES": {},
+            "VEHICLE BODIES AND TRAILERS": {},
+            "VEHICLE PARTS": {}
+        },
+        "SHIPBUILDING": {},
+        "PLEASURE BOATS AND YACHTS": {},
+        "SHIPBREAKING": {},
+        "RAILWAY EQUIPMENT": {},
+        "CYCLES AND MOTOR CYCLES": {},
+        "AEROSPACE": {
+            "AERO-ENGINES": {},
+            "AIRCRAFT COMPONENTS, NOT ELECTRICAL": {},
+            "CIVIL AIRCRAFT MANUFACTURING": {},
+            "GUIDED WEAPONS": {},
+            "CIVIL HELICOPTER MANUFACTURING": {},
+            "HOVERCRAFT MANUFACTURING": {},
+            "SATELLITE MANUFACTURING": {},
+            "SPACECRAFT MANUFACTURING": {},
+            "MILITARY AEROSPACE EQUIPMENT": {},
+            "AIRCRAFT MAINTENANCE": {}
+        },
+        "INSTRUMENT ENGINEERING": {
+            "MEASURING AND PRECISION INSTRUMENTS": {},
+            "MEDICAL EQUIPMENT": {},
+            "OPTICAL EQUIPMENT": {
+                "PHOTOGRAPHIC EQUIPMENT": {}
+            },
+            "TIMEKEEPING EQUIPMENT": {}
+        }
+    },
+    "PROCESSING INDUSTRIES": {
+        "FOOD, DRINK AND TOBACCO PROCESSING": {
+            "OILS AND FATS PROCESSING": {},
+            "SLAUGHTERHOUSES AND MEAT PROCESSING": {
+                "MEAT PROCESSING": {},
+                "POULTRY SLAUGHTER AND PROCESSING": {}
+            },
+            "DAIRY PRODUCTS PROCESSING": {},
+            "FRUIT AND VEGETABLE PROCESSING": {},
+            "FISH PROCESSING": {},
+            "GRAIN MILLING AND PROCESSING": {},
+            "STARCH PROCESSING": {},
+            "BREAD AND BISCUIT MAKING": {},
+            "SUGAR AND SUGAR PRODUCTS": {},
+            "CONFECTIONERY": {},
+            "ANIMAL FEED": {},
+            "PET FOODS": {},
+            "MISCELLANEOUS FOODS": {},
+            "SPIRITS DISTILLING": {},
+            "WINE PRODUCTION": {},
+            "BREWING": {},
+            "SOFT DRINKS": {},
+            "TOBACCO": {}
+        },
+        "TEXTILE INDUSTRY": {},
+        "LEATHER AND LEATHER GOODS": {},
+        "FOOTWEAR AND CLOTHING": {
+            "FOOTWEAR": {},
+            "CLOTHING": {},
+            "HOUSEHOLD TEXTILES PROCESSING": {},
+            "FUR GOODS": {}
+        },
+        "TIMBER PROCESSING AND WOOD ARTICLES": {
+            "WOODEN FURNITURE": {}
+        },
+        "PAPER, PRINTING AND PUBLISHING": {
+            "PAPER MANUFACTURING": {
+                "PULP": {}
+            },
+            "PAPER AND BOARD CONVERSION": {},
+            "PRINTING AND PUBLISHING": {
+                "NEWSPAPER PRINTING AND PUBLISHING": {},
+                "PERIODICAL PRINTING AND PUBLISHING": {
+                    "TRADE JOURNAL PUBLISHING": {}
+                },
+                "BOOK PRINTING AND PUBLISHING": {}
+            }
+        },
+        "RUBBER AND PLASTICS PROCESSING": {
+            "RUBBER PRODUCTS": {
+                "TYRE MANUFACTURING": {}
+            },
+            "PLASTICS PRODUCTS": {}
+        },
+        "JEWELLERY": {},
+        "MUSICAL INSTUMENTS": {},
+        "PHOTOGRAPHIC PROCESSING": {},
+        "TOYS AND GAMES": {},
+        "SPORTING EQUIPMENT": {},
+        "STATIONERY, NOT PAPER": {}
+    },
+    "CONSTRUCTION": {
+        "GENERAL CONSTRUCTION AND DEMOLITION": {},
+        "CONSTRUCTION OF BUILDINGS": {
+            "RESIDENTIAL CONSTRUCTION": {},
+            "OFFICE CONSTRUCTION": {},
+            "HOSPITAL CONSTRUCTION": {},
+            "FACTORY AND INDUSTRIAL CONSTRUCTION": {},
+            "RETAIL CONSTRUCTION": {},
+            "EDUCATIONAL FACILITY CONSTRUCTION": {},
+            "BUILDING REFURBISHMENT": {},
+            "LEISURE AND ENTERTAINMENTS CONSTRUCTION": {}
+        },
+        "CIVIL ENGINEERING": {
+            "AIRPORT CONSTRUCTION": {},
+            "BRIDGE BUILDING": {},
+            "CAR PARK CONSTRUCTION": {},
+            "DAM CONSTRUCTION": {},
+            "HARBOUR CONSTRUCTION": {},
+            "OIL PRODUCTION PLATFORM CONSTRUCTION": {},
+            "RAILWAY CONSTRUCTION": {},
+            "RESERVOIR CONSTRUCTION": {},
+            "SEWERAGE CONSTRUCTION": {},
+            "TUNNEL CONSTRUCTION": {},
+            "ROAD CONSTRUCTION": {},
+            "PIPELINE LAYING": {},
+            "POWER STATION CONSTRUCTION": {},
+            "WATER TREATMENT PLANT CONSTRUCTION": {},
+            "LAND RECLAMATION": {},
+            "SEA DEFENCE CONSTRUCTION": {},
+            "CANAL OR WATERWAY CONSTRUCTION": {}
+        },
+        "BUILDING INSTALLATIONS": {},
+        "BUILDING COMPLETION": {}
+    },
+    "DISTRIBUTION, HOTELS AND CATERING": {
+        "WHOLESALE DISTRIBUTION": {},
+        "PRODUCT TRADING AND BROKING": {},
+        "RETAIL DISTRIBUTION": {
+            "FOOD RETAILING": {},
+            "CIGARETTE, NEWSPAPER AND LIQUOR STORES": {},
+            "CHEMISTS AND DRUG STORES": {},
+            "CLOTHING STORES": {},
+            "SHOE STORES": {},
+            "HOUSEHOLD TEXTILES DISTRIBUTION": {},
+            "HOUSEHOLD GOODS AND HARDWARE": {},
+            "AUTOMOBILE DEALERS": {},
+            "FILLING STATIONS": {},
+            "BOOKS, STATIONERY RETAILING": {},
+            "SPECIALIST STORES": {
+                "OPTICIANS": {},
+                "GARDEN CENTRES": {},
+                "TOYS AND GAMES RETAILING": {}
+            },
+            "MIXED RETAIL": {
+                "DEPARTMENT STORE": {},
+                "MAIL ORDER": {},
+                "OUT OF TOWN RETAILING": {}
+            }
+        },
+        "HOTELS AND CATERING": {
+            "RESTAURANTS, CAFES AND FAST FOOD": {},
+            "BARS AND PUBLIC HOUSES": {},
+            "HOTELS AND ACCOMMODATION": {}
+        },
+        "REPAIR OF VEHICLES AND CONSUMER GOODS": {}
+    },
+    "TRANSPORT AND COMMUNICATION": {
+        "RAILWAYS": {},
+        "URBAN MASS TRANSIT SYSTEMS": {},
+        "BUS AND COACH SERVICES": {},
+        "TAXI SERVICES": {},
+        "ROAD HAULAGE": {},
+        "INLAND WATER TRANSPORT": {},
+        "SEA TRANSPORT": {},
+        "AIR TRANSPORT": {
+            "SPACE TRANSPORT": {}
+        },
+        "PORTS AND SHIPPING SUPPORT SERVICES": {},
+        "AIRPORTS AND AIR SUPPORT SERVICES": {},
+        "TRAVEL AGENTS": {},
+        "FREIGHT FORWARDING": {},
+        "STORAGE AND WAREHOUSING": {},
+        "POSTAL SERVICES": {},
+        "TELECOMMUNICATIONS": {}
+    },
+    "FINANCIAL AND BUSINESS SERVICES": {
+        "BANKING AND FINANCIAL SERVICES": {
+            "BANKING SERVICES": {
+                "CENTRAL BANKING AUTHORITIES": {},
+                "COMMERCIAL BANKING": {},
+                "SAVINGS BANKS": {}
+            },
+            "NON-BANK CREDIT INSTITUTIONS": {
+                "MORTGAGE INSTITUTIONS": {},
+                "DEVELOPMENT BANKS OR FUNDS": {},
+                "CREDIT CARD ISSUERS": {},
+                "EXPORT-IMPORT FINANCING": {}
+            },
+            "TRUSTS, SECURITIES INVESTMENT": {
+                "VENTURE CAPITAL": {},
+                "INVESTMENT TRUSTS": {},
+                "UNIT TRUSTS AND MUTUAL FUNDS": {},
+                "PENSION FUNDS": {},
+                "PERSONAL EQUITY PLANS": {}
+            }
+        },
+        "INSURANCE": {
+            "COMPOSITE INSURANCE": {},
+            "LIFE INSURANCE": {},
+            "NON-LIFE INSURANCE": {
+                "MOTOR INSURANCE": {},
+                "REINSURANCE": {}
+            }
+        },
+        "FINANCIAL SERVICES": {},
+        "INSURANCE BROKERS AND AGENTS": {},
+        "REAL ESTATE AGENTS": {},
+        "LEGAL SERVICES": {},
+        "ACCOUNTANCY AND AUDITING": {},
+        "ARCHITECTS, SURVEYORS, ETC": {},
+        "ADVERTISING AGENCIES": {},
+        "COMPUTER SERVICES": {
+            "COMPUTER MAINTENANCE AND SUPPORT": {}
+        },
+        "MANAGEMENT CONSULTANTS": {},
+        "MARKET RESEARCH AND PUBLIC RELATIONS": {
+            "PUBLIC RELATIONS CONSULTANTS": {}
+        },
+        "DOCUMENT COPYING AND DUPLICATING": {},
+        "BUSINESS AND MEDIA SERVICES": {
+            "FINANCIAL AND CREDIT REPORTING": {},
+            "FREE-LANCE JOURNALISTS": {},
+            "SALES PROMOTION": {},
+            "DIRECT MARKETING": {},
+            "MEDIA PLANNING": {}
+        },
+        "DIVERSIFIED HOLDING COMPANIES": {},
+        "RENTING AND LEASING EQUIPMENT": {
+            "AGRICULTURAL EQUIPMENT HIRE": {},
+            "CONSTRUCTION EQUIPMENT HIRE": {},
+            "OFFICE EQUIPMENT HIRE": {},
+            "CONSUMER GOODS HIRE": {},
+            "AUTOMOBILE HIRE": {},
+            "LIGHT COMMERCIAL VEHICLE HIRE": {},
+            "COMMERCIAL VEHICLE HIRE": {},
+            "OTHER TRANSPORT EQUIPMENT HIRE": {
+                "AIRCRAFT HIRING AND LEASING": {},
+                "SHIP HIRING AND LEASING": {}
+            }
+        },
+        "REAL ESTATE DEALING": {
+            "INDUSTRIAL REAL ESTATE DEALING": {},
+            "RESIDENTIAL REAL ESTATE DEALING": {},
+            "COMMERCIAL REAL ESTATE DEALING": {},
+            "RETAIL REAL ESTATE DEALING": {},
+            "RESIDENTIAL REAL ESTATE BUYING, SELLING": {}
+        }
+    },
+    "SERVICES AND ENTERTAINMENT": {
+        "REFUSE DISPOSAL": {},
+        "SEWAGE DISPOSAL": {},
+        "CLEANING SERVICES": {},
+        "HOSPITALS AND HEALTHCARE": {},
+        "FILM PRODUCTION AND DISTRIBUTION": {},
+        "TELEVISION AND RADIO": {
+            "TELEVISION BROADCASTING": {},
+            "RADIO BROADCASTING": {},
+            "CABLE TELEVISION": {},
+            "SATELLITE TELEVISION": {},
+            "TELEVISION PROGRAMME PRODUCTION": {},
+            "THEATRES AND LIVE ENTERTAINMENT VENUES": {}
+        },
+        "SPORTING FACILITIES AND VENUES": {},
+        "BETTING AND GAMBLING": {},
+        "LAUNDRIES AND DRY CLEANERS": {}
+    }
+}

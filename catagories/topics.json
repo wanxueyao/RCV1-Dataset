@@ -1,0 +1,119 @@
+{
+    "CORPORATE/INDUSTRIAL": {
+        "STRATEGY/PLANS": {},
+        "LEGAL/JUDICIAL": {},
+        "REGULATION/POLICY": {},
+        "SHARE LISTINGS": {},
+        "PERFORMANCE": {
+            "ACCOUNTS/EARNINGS": {},
+            "COMMENT/FORECASTS": {}
+        },
+        "INSOLVENCY/LIQUIDITY": {},
+        "FUNDING/CAPITAL": {
+            "SHARE CAPITAL": {},
+            "BONDS/DEBT ISSUES": {},
+            "LOANS/CREDITS": {},
+            "CREDIT RATINGS": {}
+        },
+        "OWNERSHIP CHANGES": {
+            "MERGERS/ACQUISITIONS": {},
+            "ASSET TRANSFERS": {},
+            "PRIVATISATIONS": {}
+        },
+        "PRODUCTION/SERVICES": {},
+        "NEW PRODUCTS/SERVICES": {},
+        "RESEARCH/DEVELOPMENT": {},
+        "CAPACITY/FACILITIES": {},
+        "MARKETS/MARKETING": {
+            "DOMESTIC MARKETS": {},
+            "EXTERNAL MARKETS": {},
+            "MARKET SHARE": {}
+        },
+        "ADVERTISING/PROMOTION": {},
+        "CONTRACTS/ORDERS": {
+            "DEFENCE CONTRACTS": {}
+        },
+        "MONOPOLIES/COMPETITION": {},
+        "MANAGEMENT": {
+            "MANAGEMENT MOVES": {}
+        },
+        "LABOUR": {}
+    },
+    "ECONOMICS": {
+        "ECONOMIC PERFORMANCE": {},
+        "MONETARY/ECONOMIC": {
+            "MONEY SUPPLY": {}
+        },
+        "INFLATION/PRICES": {
+            "CONSUMER PRICES": {},
+            "WHOLESALE PRICES": {}
+        },
+        "CONSUMER FINANCE": {
+            "PERSONAL INCOME": {},
+            "CONSUMER CREDIT": {},
+            "RETAIL SALES": {}
+        },
+        "GOVERNMENT FINANCE": {
+            "EXPENDITURE/REVENUE": {},
+            "GOVERNMENT BORROWING": {}
+        },
+        "OUTPUT/CAPACITY": {
+            "INDUSTRIAL PRODUCTION": {},
+            "CAPACITY UTILIZATION": {},
+            "INVENTORIES": {}
+        },
+        "EMPLOYMENT/LABOUR": {
+            "UNEMPLOYMENT": {}
+        },
+        "TRADE/RESERVES": {
+            "BALANCE OF PAYMENTS": {},
+            "MERCHANDISE TRADE": {},
+            "RESERVES": {}
+        },
+        "HOUSING STARTS": {},
+        "LEADING INDICATORS": {}
+    },
+    "GOVERNMENT/SOCIAL": {
+        "EUROPEAN COMMUNITY": {
+            "EC INTERNAL MARKET": {},
+            "EC CORPORATE POLICY": {},
+            "EC AGRICULTURE POLICY": {},
+            "EC MONETARY/ECONOMIC": {},
+            "EC INSTITUTIONS": {},
+            "EC ENVIRONMENT ISSUES": {},
+            "EC COMPETITION/SUBSIDY": {},
+            "EC EXTERNAL RELATIONS": {},
+            "EC GENERAL": {}
+        },
+        "DEFENCE": {},
+        "INTERNATIONAL RELATIONS": {},
+        "DISASTERS AND ACCIDENTS": {},
+        "ARTS, CULTURE, ENTERTAINMENT": {},
+        "ENVIRONMENT AND NATURAL WORLD": {},
+        "FASHION": {},
+        "HEALTH": {},
+        "LABOUR ISSUES": {},
+        "MILLENNIUM ISSUES": {},
+        "HUMAN INTEREST": {},
+        "DOMESTIC POLITICS": {},
+        "BIOGRAPHIES, PERSONALITIES, PEOPLE": {},
+        "RELIGION": {},
+        "SCIENCE AND TECHNOLOGY": {},
+        "SPORTS": {},
+        "WAR, CIVIL WAR": {},
+        "WEATHER": {}
+    },
+    "MARKETS": {
+        "EQUITY MARKETS": {},
+        "BOND MARKETS": {},
+        "MONEY MARKETS": {
+            "INTERBANK MARKETS": {},
+            "FOREX MARKETS": {}
+        },
+        "COMMODITY MARKETS": {
+            "SOFT COMMODITIES": {},
+            "METALS TRADING": {},
+            "ENERGY MARKETS": {}
+        }
+    }
+}
